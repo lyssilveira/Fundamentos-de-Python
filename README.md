@@ -1,38 +1,43 @@
-# Fundamentos-de-Python
 # Fundamentos de Python
 
-Repositório desenvolvido durante meus estudos de **Python**, com foco na aprendizagem dos fundamentos da linguagem e no desenvolvimento da lógica de programação.
+Repositório desenvolvido durante meus estudos de Python por meio da plataforma freeCodeCamp.
 
-## Objetivos
+O objetivo é documentar minha evolução no aprendizado da linguagem, reunindo exercícios práticos voltados aos fundamentos da programação e à resolução de problemas.
 
-- Aprender a sintaxe básica de Python.
-- Desenvolver raciocínio lógico.
-- Praticar estruturas condicionais e de repetição.
-- Trabalhar com variáveis, operadores e funções.
-- Desenvolver pequenos programas para solucionar problemas.
+## Conteúdos praticados
 
-## Exercícios e projetos
+- Variáveis e tipos de dados
+- Operadores aritméticos e lógicos
+- Estruturas condicionais (`if`, `elif`, `else`)
+- Definição e utilização de funções
+- Parâmetros e valores de retorno
+- Validação de dados
+- Manipulação de strings
+- Tuplas e operações com coleções
+- Organização e reutilização de código
+
+## Exercícios desenvolvidos
 
 | Arquivo | Descrição |
 |---|---|
-| cadastro.py | Exercício de cadastro |
-| cifradecesar.py | Exercício de lógica |
-| cinema.py | Exercício de programação |
-| contas.py | Exercício de operações |
-| desconto.py | Exercício de cálculos |
-| dispensa.py | Exercício de programação |
-| personagemrpg.py | Exercício com personagens de RPG |
-| plan_viagem.py | Exercício de planejamento de viagem |
+| `cadastro.py` | Manipulação e formatação de informações cadastrais |
+| `cifradecesar.py` | Implementação de criptografia e descriptografia com a Cifra de César |
+| `cinema.py` | Simulação de regras para compra de ingressos e cálculo de valores |
+| `contas.py` | Cálculo e divisão de despesas entre pessoas |
+| `desconto.py` | Função para cálculo de descontos com validação de parâmetros |
+| `dispensa.py` | Simulação de controle de estoque de ingredientes |
+| `personagemrpg.py` | Criação de personagens com validação de atributos |
+| `plan_viagem.py` | Lógica de decisão para escolha de meios de transporte |
 
-## Tecnologias
+## Tecnologias e ferramentas
 
 - Python 3
 - Visual Studio Code
+- Git e GitHub
+- freeCodeCamp
 
-## Formação
+## Objetivo do repositório
 
-Estudos realizados por meio da plataforma freeCodeCamp.
+Este projeto faz parte da minha trajetória de aprendizado em desenvolvimento de software, servindo como registro da aplicação prática dos conceitos fundamentais de Python.
 
----
-
-Este repositório faz parte da minha jornada de aprendizado e evolução na área de desenvolvimento de software.
+Novos exercícios e projetos serão adicionados conforme minha evolução na linguagem.
